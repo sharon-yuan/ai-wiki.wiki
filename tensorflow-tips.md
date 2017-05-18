@@ -7,7 +7,7 @@ sudo ldconfig /usr/local/cuda-8.0/lib64
 >tl.files.save_npz()
 
 ### Load and save sep network
-''def save_sep_npz(save_list=[], name='model.npz', sess=None):
+    def save_sep_npz(save_list=[], name='model.npz', sess=None):
 
     save_list_var = []
 
@@ -44,7 +44,7 @@ sudo ldconfig /usr/local/cuda-8.0/lib64
     print("[*] %s saved" % name)
 
 
-def load_sep_npz(path='', name='model.npz'):
+    def load_sep_npz(path='', name='model.npz'):
 
     d=[]
 
@@ -58,4 +58,4 @@ def load_sep_npz(path='', name='model.npz'):
 
         count+=1
 
-    return d''
+    return d
