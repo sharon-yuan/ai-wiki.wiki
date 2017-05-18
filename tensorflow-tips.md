@@ -9,53 +9,53 @@ sudo ldconfig /usr/local/cuda-8.0/lib64
 ### Load and save sep network
     def save_sep_npz(save_list=[], name='model.npz', sess=None):
 
-    save_list_var = []
+        save_list_var = []
 
-    if sess:
+        if sess:
 
-        save_list_var = sess.run(save_list)
+            save_list_var = sess.run(save_list)
 
-    else:
+        else:
 
-        try:
+            try:
 
-            for k, value in enumerate(save_list):
+                for k, value in enumerate(save_list):
 
-                save_list_var.append(value.eval())
+                    save_list_var.append(value.eval())
 
-        except:
+            except:
 
-            print(" Fail to save model, Hint: pass the session into this function, save_npz(network.all_params, name='model.npz', sess=sess)")
+                print(" Fail to save model, Hint: pass the session into this function, save_npz(network.all_params, name='model.npz', sess=sess)")
 
-    if type(save_list_var) == "list":
+        if type(save_list_var) == "list":
 
-        count=0
+            count=0
 
-        while count < save_list_var:
+            while count < save_list_var:
 
-            np.savez(name+str[count], params=save_list_var[count])
+                np.savez(name+str[count], params=save_list_var[count])
 
-            count+=1
+                count+=1
 
-    save_list_var = None
+        save_list_var = None
 
-    del save_list_var
+        del save_list_var
 
-    print("[*] %s saved" % name)
+        print("[*] %s saved" % name)
 
 
     def load_sep_npz(path='', name='model.npz'):
 
-    d=[]
+        d=[]
 
-    count=0
+        count=0
 
-    while count <3:
+        while count <3:
 
-        print count
+            print count
 
-    	d.append(np.load(path+name+str(count)+".npz"))
+    	    d.append(np.load(path+name+str(count)+".npz"))
 
-        count+=1
+            count+=1
 
-    return d
+        return d
