@@ -1,9 +1,12 @@
+## issue 1 can not import tensorlayer
 > ImportError: libcusolver.so.8.0: cannot open shared object file: No such file or directory
  
 sudo ldconfig /usr/local/cuda-8.0/lib64
 
+## issue 2 can not save npz file when the vector shape is not regular
 >tl.files.save_npz()
-## Load and save sep network
+
+### Load and save sep network
 def save_sep_npz(save_list=[], name='model.npz', sess=None):
     ## save params into a list
     save_list_var = []
@@ -23,13 +26,6 @@ def save_sep_npz(save_list=[], name='model.npz', sess=None):
     save_list_var = None
     del save_list_var
     print("[*] %s saved" % name)
-
-    ## save params into a dictionary
-    # rename_dict = {}
-    # for k, value in enumerate(save_dict):
-    #     rename_dict.update({'param'+str(k) : value.eval()})
-    # np.savez(name, **rename_dict)
-    # print('Model is saved to: %s' % name)
 
 def load_sep_npz(path='', name='model.npz'):
     d=[]
