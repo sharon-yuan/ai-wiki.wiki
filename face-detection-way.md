@@ -17,4 +17,4 @@
 * 变换域特征
 * 镶嵌式特征
 
-[from this article]（http://www.ixueshu.com/document/ca3d0bb8007c509b318947a18e7f9386.html）
+[from this article](http://www.ixueshu.com/document/ca3d0bb8007c509b318947a18e7f9386.html)
