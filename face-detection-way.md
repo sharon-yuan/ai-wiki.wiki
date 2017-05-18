@@ -1,4 +1,4 @@
-##face detection way
+## face detection way
 
 * Skin Color Model Based Approaches
 * Template Matching Based Approaches
@@ -7,7 +7,7 @@
 
 [from this article](http://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1140&context=gradreports)
 
-##face 特征
+## face 特征
 
 * 颜色（肤色，发色）
 * 直方图
